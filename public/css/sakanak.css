@@ -1,0 +1,25 @@
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, 'Noto Kufi Arabic', 'Cairo', Arial, sans-serif;
+    background-color: #f0f9ff;
+    color: #0f172a;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+.custom-img-slot {
+    border: 2px dashed #7dd3fc;
+    background-color: #f0f9ff;
+    color: #0369a1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
